@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:I[60777,["/_next/static/chunks/0u0gyytr7h3t..js","/_next/static/chunks/0sni8zi9k5-z6.js","/_next/static/chunks/0t~c7d~e7vc5d.js"],"default"]
+4:I[32225,["/_next/static/chunks/0u0gyytr7h3t..js","/_next/static/chunks/0sni8zi9k5-z6.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+:HL["/images/remote-work.jpg","image"]
+3:T480,<h1>De 5 Beste Verktøyene for Fjernarbeid i 2025</h1>
+<p>Fjernarbeid har blitt den nye normalen for mange. Her er de verktøyene som faktisk gjør en forskjell.</p>
+<h2>1. Notion - All-in-one Workspace</h2>
+<p>Notion kombinerer notater, databaser og prosjektstyring i én plattform. Perfekt for både individer og team.</p>
+<p><strong>Fordeler:</strong></p>
+<ul>
+<li>Fleksible databaser</li>
+<li>Stort utvalg maler</li>
+<li>God samarbeidsfunksjonalitet</li>
+</ul>
+<h2>2. Slack - Kommunikasjon</h2>
+<p>Fortsatt kongen av team-kommunikasjon. Integrasjonene gjør det til et kraftfullt nav i arbeidsflyten.</p>
+<h2>3. Linear - Prosjektstyring</h2>
+<p>For utviklingsteam er Linear uovertruffen. Raskt, keyboard-drevet, og designet for fokus.</p>
+<h2>4. Figma - Design Samarbeid</h2>
+<p>Figma har revolusjonert design-samarbeid. Real-time editing og kommentering gjør det uunnværlig.</p>
+<h2>5. Around - Video Møter</h2>
+<p>Et friskt alternativ til Zoom og Teams. Fokus på korte, effektive møter uten "Zoom fatigue".</p>
+<hr>
+<p><strong>Konklusjon</strong>: Velg verktøy som passer din arbeidsstil. Det viktigste er at teamet faktisk bruker dem!</p>
+0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"py-16 sm:py-24","children":["$","div",null,{"className":"mx-auto max-w-3xl px-4 sm:px-6 lg:px-8","children":[["$","header",null,{"className":"mb-10","children":[["$","div",null,{"className":"flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400 mb-4","children":[["$","time",null,{"dateTime":"2025-03-20","children":"20. mars 2025"}],["$","span",null,{"children":"•"}],["$","span",null,{"children":[1," min lesning"]}]]}],["$","h1",null,{"className":"text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 mb-4","children":"De 5 Beste Verktøyene for Fjernarbeid i 2025"}],["$","p",null,{"className":"text-lg sm:text-xl text-zinc-600 dark:text-zinc-400","children":"En gjennomgang av de mest essensielle verktøyene for produktivt fjernarbeid i 2025."}],["$","div",null,{"className":"flex flex-wrap gap-2 mt-6","children":[["$","span","fjernarbeid",{"className":"inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300","children":"fjernarbeid"}],["$","span","produktivitet",{"className":"inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300","children":"produktivitet"}],["$","span","verktøy",{"className":"inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300","children":"verktøy"}]]}]]}],["$","div",null,{"className":"mb-10","children":["$","img",null,{"src":"/images/remote-work.jpg","alt":"De 5 Beste Verktøyene for Fjernarbeid i 2025","className":"w-full h-auto rounded-xl"}]}],["$","div",null,{"className":"prose-wrapper","children":["$","$L2",null,{"content":"$3"}]}],["$","footer",null,{"className":"mt-16 pt-8 border-t border-zinc-200 dark:border-zinc-800","children":["$","div",null,{"className":"flex items-center justify-between","children":[["$","div",null,{"className":"text-sm text-zinc-500 dark:text-zinc-400","children":["Skrevet av ",["$","span",null,{"className":"font-medium text-zinc-900 dark:text-zinc-100","children":"Elvis"}]]}],["$","a",null,{"href":"/blog","className":"text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors","children":"← Tilbake til artikler"}]]}]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/0t~c7d~e7vc5d.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"cZsN6NzwZoZT92W8u_rGd"}
+6:null
